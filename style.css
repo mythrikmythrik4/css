@@ -1,0 +1,33 @@
+*{
+    margin: 2px;
+}
+.header{
+    background-color: blue;
+    padding: 50px;
+}
+.left{
+    background-color: aqua;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 50px;
+
+}
+.main{
+    display: flex;
+    flex:1;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-flow: 50px;
+}
+.maincontent{
+    background-color: blueviolet;
+    flex-grow: 2;
+
+}
+.footer{
+    background-color: aquamarine;
+    padding: column;
+    flex-direction: column;
+    text-align: center;
+    padding: 50px;
+}

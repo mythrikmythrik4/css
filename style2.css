@@ -1,0 +1,16 @@
+*{
+    margin: 2px;
+}
+.header{
+    background-color: blue;
+    padding: 50px;
+}
+
+.mainn{
+    background-color: blueviolet;
+    padding: 50px;
+    flex-direction: column;
+}
+    
+    
+
